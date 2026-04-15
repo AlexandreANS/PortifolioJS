@@ -1,0 +1,496 @@
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Variáveis ===== */
+:root {
+  --bg: #f9f9f9;
+  --text: #111;
+  --muted: #666;
+  --border: #eaeaea;
+  --radius: 16px;
+  --transition: 0.35s ease;
+}
+
+/* ===== Base ===== */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+/* ===== HERO ===== */
+.hero {
+  margin-bottom: 100px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.hero h2 {
+  font-size: 1.3rem;
+  color: var(--muted);
+  margin: 12px 0 24px;
+}
+
+.hero p {
+  max-width: 520px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* ===== PROJETOS ===== */
+.projects {
+  text-align: center;
+}
+
+.projects h3 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+/* ===== GRID ===== */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* ===== CARD ===== */
+.project-card {
+  background: white;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+  cursor: pointer;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.project-card span {
+  opacity: 0.7;
+}
+
+/* Hover */
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== HEADER ===== */
+.header {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 24px;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  align-items: center;
+  /* 🔥 alinhamento correto */
+  justify-content: space-between;
+}
+
+/* logo */
+.logo {
+  width: 65px;
+  height: auto;
+  margin-right: 12px;
+  display: block;
+}
+
+/* nome */
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* menu */
+nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #111;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin: 80px auto;
+  max-width: 700px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+}
+
+/* ===== PROJETOS (cards homepage) ===== */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin: 80px auto;
+  max-width: 1100px;
+  padding: 0 24px;
+}
+
+.project-card {
+  width: 280px;
+  text-align: center;
+  text-decoration: none;
+  color: #111;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 100px auto 40px;
+  padding: 0 24px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ===== PÁGINA DE PROJETO ===== */
+.project-header {
+  max-width: 800px;
+  margin: 80px auto 60px;
+  padding: 0 24px;
+  text-align: center;
+  position: relative;
+}
+
+.project-header h1 {
+  font-size: 2.6rem;
+}
+
+.project-header .back {
+  position: absolute;
+  left: 24px;
+  top: 0;
+  text-decoration: none;
+  color: #666;
+}
+
+/* conteúdo */
+.project-content {
+  max-width: 800px;
+  margin: 0 auto 100px;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.project-content section {
+  background: #fff;
+  border: 2px solid #eaeaea;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+/* ===== FORM ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form input,
+.form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+
+.form button:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+  .projects {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.project-header .back {
+  position: absolute;
+  top: -10px;
+  left: 24px;
+  font-size: 0.9rem;
+}
+
+/* ===== HERO COM FOTO ===== */
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* texto */
+.hero-text {
+  max-width: 600px;
+  text-align: left;
+}
+
+/* imagem */
+.hero-image img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  /* 🔥 deixa circular */
+  border: 4px solid #eaeaea;
+}
+
+/* responsivo */
+@media (max-width: 900px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+}
+
+.profile-pic {
+  transition: 0.3s;
+}
+
+.profile-pic:hover {
+  transform: scale(1.08);
+}
+
+/* organização da navbar */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* FOTO */
+.profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  /* 🔥 circular */
+  object-fit: cover;
+  border: 1px solid #746800;
+}
+
+.profile-pic {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eaeaea;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+
+/* ===== PERFIL ===== */
+.profile-big {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #eaeaea;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  /* 🔥 AGORA VAI FUNCIONAR */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+.modal {
+  display: none;
+  /* 🔥 começa escondido */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 320px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d4d;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #cc0000;
+}
+
+/* ===== DARK MODE ===== */
+.dark-mode {
+  background: #111;
+  color: #f5f5f5;
+}
+
+/* textos */
+.dark-mode p,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4 {
+  color: #f5f5f5;
+}
+
+/* cards */
+.dark-mode .project-card {
+  background: #1a1a1a;
+  border-color: #333;
+}
+
+/* navbar e links */
+.dark-mode nav a {
+  color: #f5f5f5;
+}
+
+/* formulário */
+.dark-mode input,
+.dark-mode textarea {
+  background: #1a1a1a;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+/* botão */
+.dark-mode button {
+  background: #f5f5f5;
+  color: #111;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Alexandre Antunes Silveira — Portfólio</title>
+  <meta name="description" content="Portfólio desenvolvedor web." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="nav">
+      <button id="themeToggle">🌙</button>
+      <img src="images/logo.png" alt="Logo" class="logo">
+      <h1 class="logo-text"> Alexandre Antunes Silveira</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="../projects/perguntas.html">Contato</a>
+      </nav>
+      <a href="../projects/perfil.html">
+        <img src="../images/eu.png" alt="Foto" class="profile-pic">
+      </a>
+    </div>
+
+    <section class="hero" id="sobre">
+      <h2>Desenvolvedor Full Stack</h2>
+      <p>Sou desenvolvedor iniciante com formação técnica em Informática pelo IF-Sul e estou cursando Análise e
+        Desenvolvimento de Sistemas. Tenho foco em Java e JavaScript, além de conhecimentos básicos
+        em outras linguagens. Tenho interesse em atuar com banco de dados e mantenho forte compromisso com o aprendizado
+        contínuo.
+        Possuo nível intermediário em inglês e espanhol, além de boas habilidades de comunicação, trabalho em equipe e
+        desenvolvimento profissional.</p>
+    </section>
+
+
+
+  </header>
+
+  <main class="projects">
+
+    <a href="projects/project-a.html" class="project-card">
+      <img src="../images/project-a.png" alt="">
+      <h2>Site Escolar(Geteco)</h2>
+      <p>Aplicação web moderna com foco em UX</p>
+
+
+      <div class="tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JS</span>
+        <span>Node</span>
+        <span>React</span>
+        <span>Firebase</span>
+
+      </div>
+
+    </a>
+
+    <a href="projects/project-b.html" class="project-card">
+      <img src="../images/project-b.png" alt="">
+
+      <h2>OS JOGOS NA EDUCAÇÃO INFANTIL (BIOLOGIA)</h2>
+      <p>Sistema funcional e escalável</p>
+
+      <div class="tags">
+
+        <span>Unity</span>
+        <span>JS</span>
+      </div>
+
+
+    </a>
+
+    <a href="../projects/project-c.html" class="project-card">
+      <img src="../images/project-c.png" alt="">
+      <h2>OS JOGOS NA EDUCAÇÃO INFANTIL (MATEMÁTICA)</h2>
+      <p>Projeto experimental e criativo</p>
+
+
+      <div class="tags">
+        <span>Unity</span>
+        <span>JS</span>
+      </div>
+
+
+
+    </a>
+    <button id="btnAdd" class="add-btn">+ Adicionar Projeto</button>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <h2>Novo Projeto</h2>
+
+        <input type="text" id="newTitle" placeholder="Título do projeto">
+        <input type="text" id="newDesc" placeholder="Descrição">
+        <input type="text" id="newImg" placeholder="Caminho da imagem">
+        <input type="text" id="newLink" placeholder="Link do projeto">
+
+        <button id="saveProject">Salvar</button>
+        <button id="deleteLast">Excluir último</button> <!-- 🔥 AQUI -->
+        <button id="closeModal">Cancelar</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Seu Nome</span>
+
+    <a href="https://www.linkedin.com/in/alexandre-antunes-silveira-840550351/?lipi=urn%3Ali%3Apage%3Ad_flagship3_job_details%3BI7zCbbppQSSjn4UHDOqIdg%3D%3D"
+      target="_blank">GitHub • LinkedIn</a>
+  </footer>
+  <section>
+    <script src="../js/addProject.js" defer></script>
+  </section>
+  <script src="../js/theme.js" defer></script>
+
+</body>
+
+</html>

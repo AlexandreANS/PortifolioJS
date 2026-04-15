@@ -1,0 +1,120 @@
+import { projects } from "./index.js";
+
+const app = document.getElementById("app");
+
+app.innerHTML = `
+  <main class="container">
+    <section class="hero">
+      <h1>Seu Nome</h1>
+      <h2>Desenvolvedor Front-End</h2>
+      <p>Interfaces limpas, funcionais e interativas.</p>
+    </section>
+
+    <section class="projects">
+      <h3>Projetos</h3>
+      <div class="project-list"></div>
+    </section>
+  </main>
+`;
+
+const list = document.querySelector(".project-list");
+
+projects.forEach(project => {
+  const card = document.createElement("article");
+  card.className = "project-card";
+  card.style.setProperty("--accent", project.color);
+
+  card.innerHTML = `
+    <h4>${project.title}</h4>
+    <p>${project.description}</p>
+    <span>Ver projeto →</span>
+  `;
+
+  card.onclick = () => {
+    window.location.href = `/projeto/${project.slug}`;
+  };
+
+  list.appendChild(card);
+});
+
+
+
+const projectContainer = document.getElementById("project");
+
+const projects = {
+  "landing-page-saas": {
+    title: "Landing Page SaaS",
+    description: "Projeto focado em conversão e UI moderna."
+  },
+  "dashboard-web": {
+    title: "Dashboard Web",
+    description: "Painel com dados em tempo real."
+  },
+  "aplicacao-javascript": {
+    title: "Aplicação JavaScript",
+    description: "App interativo com foco em performance."
+  }
+};
+
+const slug = window.location.pathname.split("/").pop();
+const project = projects[slug];
+
+if (!project) {
+  projectContainer.innerHTML = "<h1>Projeto não encontrado</h1>";
+} else {
+  projectContainer.innerHTML = `
+    <a href="/">← Voltar</a>
+    <h1>${project.title}</h1>
+    <p>${project.description}</p>
+  `;
+}
+export default {
+  slug: "landing-page-saas",
+  title: "Landing Page SaaS",
+  description: "Landing page moderna com foco em conversão.",
+  longDescription:
+    "Projeto focado em performance, SEO e UI moderna, criado para aumentar taxa de conversão.",
+  stack: ["HTML", "CSS", "JavaScript"],
+  color: "#6C63FF",
+  github: "https://github.com/seuuser/landing",
+  demo: "https://seusite.com"
+};
+import landing from "./landing-page-saas.js";
+import dashboard from "./dashboard-web.js";
+import appJs from "./aplicacao-javascript.js";
+
+export const projects = [
+  landing,
+  dashboard,
+  appJs
+];
+
+export function getProjectBySlug(slug) {
+  return projects.find(p => p.slug === slug);
+}
+
+export default {
+  slug: "dashboard-web",
+  title: "Dashboard Web",
+  description: "Dashboard funcional com dados em tempo real.",
+  longDescription:
+    "Interface administrativa com gráficos, foco em UX e clareza da informação.",
+  stack: ["JavaScript", "Chart.js", "CSS"],
+  color: "#00C896",
+  github: "#",
+  demo: "#"
+};
+
+
+export default {
+  slug: "aplicacao-javascript",
+  title: "Aplicação JavaScript",
+  description: "Aplicação interativa e performática.",
+  longDescription:
+    "Projeto focado em interatividade, animações e boas práticas em JavaScript.",
+  stack: ["JavaScript"],
+  color: "#FF6584",
+  github: "#",
+  demo: "#"
+};
+adsadaw

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contato — Alexandre</title>
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <header class="project-header">
+    <a href="/index.html" class="back">← Voltar</a>
+    <img src="../images/logo.png" alt="Logo" class="logo">
+    <button id="themeToggle">🌙</button>
+
+    <a href="perfil.html">
+      <img src="../images/eu.png" alt="Foto" class="profile-pic">
+    </a>
+    <h1>Contato</h1>
+    <p>Entre em contato para oportunidades, projetos ou networking.</p>
+  </header>
+
+  <main class="project-content">
+    <div id="msg"></div>
+    <div id="em"></div>
+
+    <form class="form">
+
+      <label>Seu nome</label>
+      <input type="text" id="txtNome" placeholder="Digite seu nome">
+
+      <label>Email</label>
+      <input type="email" id="txtEmail" placeholder="Digite seu email">
+
+      <label>Assunto</label>
+      <input type="text" id="txtAssunto" placeholder="Ex: Proposta de trabalho">
+
+      <label>Mensagem</label>
+      <textarea id="txtMensagem" placeholder="Escreva sua mensagem..."></textarea>
+
+      <button type="button" id="btnValidar">Enviar Mensagem</button>
+
+    </form>
+
+    <script src="../js/validacao.js" defer></script>
+    <script src="../js/theme.js" defer></script>
+
+  </main>
+</body>
+
+</html>

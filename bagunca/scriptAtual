@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projeto A — Seu Nome</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+<link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="project-header">
+    <a href="../index.html" class="back">← Voltar</a>
+    <h1>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</h1>
+    <h1>Site escolar informativo.</h1>
+    <p> Um site informativo sobre a escola Doutor Antenor Gonçalves Pereira, conhecida popularmente como Geteco. Totalmente desenvolvido por mim e meus colegas todos estudantes do curso de tecnologia em analise e desenvolvimento de sistemas. </p>
+  </header>
+
+  <main class="project-content">
+
+    <section>
+      <h2>Sobre o projeto</h2>
+      <p>
+        Este projeto foi desenvolvido com foco em performance,
+        usabilidade e arquitetura limpa.
+      </p>
+    </section>
+
+    <section>
+      <h2>Tecnologias</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Node.js</li>
+        <li>Firebase</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <a href="#" target="_blank">🔗 Demo</a><br />
+      <a href="#" target="_blank">💻 Repositório</a>
+    </section>
+
+  </main>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projeto A — Seu Nome</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+<link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="project-header">
+    <a href="../index.html" class="back">← Voltar</a>
+    <h1>  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 
+    </h1>
+    <h1>OS JOGOS NA EDUCAÇÃO INFANTIL: UMA FERRAMENTA LÚDICA DE APOIO 
+AO ENSINO DA BIOLOGIA</h1>
+    <p>Jogo digital educativo desenvolvido em Unity para apoiar o ensino de Biologia na Educação Infantil. Através de interações lúdicas, o jogo trabalha habitats, produções naturais dos animais e noções básicas de cadeias alimentares.</p>
+  </header>
+
+  <main class="project-content">
+
+    <section>
+      <h2>Sobre o projeto</h2>
+      <p>
+      Este projeto consiste no desenvolvimento de um jogo digital educativo voltado à Educação Infantil, com foco em conteúdos introdutórios de Biologia. A proposta utiliza elementos lúdicos para auxiliar no aprendizado, permitindo que crianças associem animais aos seus habitats, produções naturais e relações de presa e predador, introduzindo noções básicas de cadeias alimentares.
+
+O jogo foi desenvolvido por acadêmicos do curso de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS) do IFSul – Campus Bagé, passando pelas etapas de concepção, prototipação no Canva e implementação na engine Unity. A iniciativa integra ações de extensão, com a perspectiva de aplicação em contextos escolares reais, contribuindo tanto para a formação prática dos estudantes quanto para a criação de um recurso pedagógico inovador.
+      </p>
+    </section>
+
+    <section>
+      <h2>Tecnologias</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Node.js</li>
+        <li>MongoDB</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <a href="#" target="_blank">🔗 Demo</a><br />
+      <a href="#" target="_blank">💻 Repositório</a>
+    </section>
+
+  </main>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projeto A — Seu Nome</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+<link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="project-header">
+    <a href="../index.html" class="back">← Voltar</a>
+    <h1>ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</h1>
+    <h1>PS JOGOS NA EDUCAÇÃO INFANTIL: UMA FERRAMENTA LÚDICA DE APOIO 
+AO ENSINO DA MATEMÁTICA</h1>
+    <p>Descrição curta e objetiva do projeto</p>
+  </header>
+
+  <main class="project-content">
+
+    <section>
+      <h2>Sobre o projeto</h2>
+      <p>
+        Este projeto foi desenvolvido com foco em performance,
+        usabilidade e arquitetura limpa.
+      </p>
+    </section>
+
+    <section>
+      <h2>Tecnologias</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Node.js</li>
+        <li>MongoDB</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <a href="#" target="_blank">🔗 Demo</a><br />
+      <a href="#" target="_blank">💻 Repositório</a>
+    </section>
+
+  </main>
+
+</body>
+</html>
+
+Index
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Alexandre Antunes Silveira — Portfólio</title>
+  <meta name="description" content="Portfólio profissional de desenvolvedor web." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>Alexandre Antunes Silveira</h1>
+    <p>Tecnico de informatica formado no Instituto Federal Sul Rio-grandense. </p>
+    <p>Atualmente no quarto semestre da faculdade de tecnologia em analise e desenvolvimento de dados, trabalho principalmente com java, JS, Postgres também tendo conhecimento em html e css. </p>
+    <p>Também caso se faça necessario tenho vontade e disposição para aprender qualquer linguagem requisitada.</p>
+  </header>
+
+  <main class="projects">
+
+    <a href="projects/project-a.html" class="project-card">
+      <h2>Site Escolar(Geteco)</h2>
+      <p>Aplicação web moderna com foco em UX</p>
+    </a>
+
+    <a href="projects/project-b.html" class="project-card">
+      <h2>OS JOGOS NA EDUCAÇÃO INFANTIL (BIOLOGIA)</h2>
+      <p>Sistema funcional e escalável</p>
+    </a>
+
+    <a href="projects/project-c.html" class="project-card">
+      <h2>OS JOGOS NA EDUCAÇÃO INFANTIL (MATEMÁTICA)</h2>
+      <p>Projeto experimental e criativo</p>
+    </a>
+
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Seu Nome</span>
+
+       <a href="https://www.linkedin.com/in/alexandre-antunes-silveira-840550351/?lipi=urn%3Ali%3Apage%3Ad_flagship3_job_details%3BI7zCbbppQSSjn4UHDOqIdg%3D%3D" target="_blank">GitHub • LinkedIn</a>
+  </footer>
+
+</body>
+</html>
+
+
+JS
+
+const express = require("express");
+const path = require("path");
+
+const app = express();
+const PORT = 3000;
+
+// Servir arquivos estáticos
+app.use(express.static(path.join(__dirname, "public")));
+
+// Rota principal
+app.get("/", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "index.html"));
+});
+
+app.listen(PORT, () => {
+  console.log(`Servidor rodando em http://localhost:${PORT}`);
+});
